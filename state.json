@@ -1,14 +1,6 @@
 {
-  "nextTheme": 8,
+  "nextTheme": 9,
   "written": [
-    {
-      "date": "2026-09-30",
-      "slug": "2026-09-30-the-data-moat",
-      "title": "The node that holds the keys is the business",
-      "theme": "The Data Moat Is Local",
-      "reason": "rotation",
-      "hook": "FDA clears AI tool for detecting undiagnosed heart valve disease in ECGs - Cardiovascular Business"
-    },
     {
       "date": "2026-10-01",
       "slug": "2026-10-01-equity-centered-flexibility",
@@ -480,6 +472,14 @@
       "theme": "Inclusive Adaptive Capacity",
       "reason": "trending",
       "hook": "Digital Innovations at Community Health Centers: AI Ambient Scribing in Rural Health Care - Commonwealth Fund"
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "2026-11-29-building-from-a-phone",
+      "title": "Seventeen products built from a phone in Ada",
+      "theme": "Building From a Phone",
+      "reason": "rotation",
+      "hook": "Alex Karp on Artistry, Leadership, and Sovereign AI: A Conversation with Citi’s Leon Kalvaria (Transcript) - The Singju Post"
     }
   ]
 }
