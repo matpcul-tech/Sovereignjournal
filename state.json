@@ -1,14 +1,6 @@
 {
-  "nextTheme": 9,
+  "nextTheme": 0,
   "written": [
-    {
-      "date": "2026-10-01",
-      "slug": "2026-10-01-equity-centered-flexibility",
-      "title": "Flexible hours did not fix the night-shift clerk",
-      "theme": "Equity-Centered Flexibility",
-      "reason": "rotation",
-      "hook": "Senate Democrats block House-passed data center bill aimed at addressing energy costs - cbsnews.com"
-    },
     {
       "date": "2026-10-02",
       "slug": "2026-10-02-sovereignty-tension",
@@ -480,6 +472,14 @@
       "theme": "Building From a Phone",
       "reason": "rotation",
       "hook": "Alex Karp on Artistry, Leadership, and Sovereign AI: A Conversation with Citi’s Leon Kalvaria (Transcript) - The Singju Post"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "2026-11-30-governance-before-compute",
+      "title": "The University of Utah got the ARPA-H award. Who owns the room?",
+      "theme": "Governance Before Compute",
+      "reason": "rotation",
+      "hook": "U receives ARPA-H award to build secure national health platform - The University of Utah"
     }
   ]
 }
