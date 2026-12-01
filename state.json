@@ -1,14 +1,6 @@
 {
-  "nextTheme": 0,
+  "nextTheme": 1,
   "written": [
-    {
-      "date": "2026-10-02",
-      "slug": "2026-10-02-sovereignty-tension",
-      "title": "The speed you borrow is the sovereignty you give back",
-      "theme": "Sovereignty Tension",
-      "reason": "trending",
-      "hook": "Palantir and Armada Partner to Accelerate Sovereign AI Infrastructure - Yahoo Finance"
-    },
     {
       "date": "2026-10-03",
       "slug": "2026-10-03-governance-before-compute",
@@ -480,6 +472,14 @@
       "theme": "Governance Before Compute",
       "reason": "rotation",
       "hook": "U receives ARPA-H award to build secure national health platform - The University of Utah"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "2026-12-01-inclusive-adaptive-capacity",
+      "title": "The rural hospital adapted. Count who was in the room first.",
+      "theme": "Inclusive Adaptive Capacity",
+      "reason": "rotation",
+      "hook": "HLTH 2026: Viz.ai executive shares lessons from effort to expand AI adoption at rural hospitals - Fierce Healthcare"
     }
   ]
 }
