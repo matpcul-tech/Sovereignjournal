@@ -1,0 +1,64 @@
+---
+import Base from "../../layouts/Base.astro";
+import config from "../../../config.json";
+import { guides } from "../../data/guides.js";
+
+export function getStaticPaths() {
+  return guides.map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+}
+
+const { guide } = Astro.props;
+const site = Astro.site?.toString().replace(/\/$/, "") ?? "https://www.sovereig.app";
+const url = `${site}/guides/${guide.slug}/`;
+const fmt = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+const ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: guide.title,
+      description: guide.description,
+      dateModified: guide.updated,
+      datePublished: guide.updated,
+      mainEntityOfPage: url,
+      author: { "@type": "Person", name: config.author },
+      publisher: { "@type": "Organization", name: "Sovereign Shield Technologies", url: "https://www.sovereignshieldtechnologies.com/" },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: guide.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+    },
+  ],
+};
+---
+<Base title={guide.title} description={guide.description} canonical={url}>
+  <article class="post">
+    <a class="back" href="/guides/">All guides</a>
+    <header>
+      <div class="meta"><span>Guide</span><time datetime={guide.updated}>Updated {fmt(guide.updated)}</time></div>
+      <h1>{guide.title}</h1>
+      <p class="lede">{guide.lede}</p>
+      <p class="byline"><strong>{config.author}</strong>. {config.authorLine}</p>
+    </header>
+    <div class="prose">
+      {guide.sections.map((s) => (
+        <>
+          <h2>{s.h}</h2>
+          {s.p.map((para) => <p set:html={para} />)}
+        </>
+      ))}
+      <h2>Short answers</h2>
+      {guide.faq.map(([q, a]) => (
+        <>
+          <h3>{q}</h3>
+          <p>{a}</p>
+        </>
+      ))}
+      <h2>Read next</h2>
+      <ul>
+        {guide.related.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+      </ul>
+    </div>
+  </article>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>

@@ -1,0 +1,20 @@
+---
+import Base from "../../layouts/Base.astro";
+import { guides } from "../../data/guides.js";
+const site = Astro.site?.toString().replace(/\/$/, "") ?? "https://www.sovereig.app";
+---
+<Base title="Guides" description="Plain answers to the questions tribal health programs, community health centers and leaders ask about sovereign AI." canonical={`${site}/guides/`}>
+  <p class="kicker">Guides</p>
+  <h1 class="page-title">Plain answers to the questions buyers ask.</h1>
+  <p class="lede">The journal is the daily record. These pages are the reference shelf: what to ask, what to check, and where Sovereign Shield honestly stands.</p>
+  <div class="rule"></div>
+  <ol class="constructs">
+    {guides.map((g, i) => (
+      <li class="card">
+        <div class="card-top"><span class="num">{String(i + 1).padStart(2, "0")}</span><span class="kind">Guide</span></div>
+        <h3><a href={`/guides/${g.slug}/`}>{g.title}</a></h3>
+        <p class="field">{g.description}</p>
+      </li>
+    ))}
+  </ol>
+</Base>
