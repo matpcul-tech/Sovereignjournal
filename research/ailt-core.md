@@ -4,7 +4,7 @@ Replace or extend this file with the actual manuscript text. The writer loads wh
 
 ## Origin
 - Developed through Matt Culwell's doctoral research in Strategic Leadership at Liberty University.
-- Published as a book on Amazon KDP (ailt-leadership.vercel.app). Manuscript is roughly 73,000 words.
+- Published as a book on Amazon KDP (www.ailt-leadership.com). Manuscript is roughly 73,000 words.
 - Journal submissions prepared for Leadership Quarterly, Leadership (Sage), and JLOS.
 
 ## Core constructs
