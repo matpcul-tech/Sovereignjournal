@@ -1,5 +1,6 @@
 // Lists every page and entry so crawlers can find them. Rebuilt on each deploy, so new entries appear on their own.
 import { getCollection } from "astro:content";
+import { guides } from "../data/guides.js";
 
 const STATIC_PATHS = ["/", "/archive/", "/theory/", "/stack/", "/about/", "/subscribe/", "/privacy/"];
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -13,6 +14,8 @@ export async function GET(context) {
   const urls = [
     ...STATIC_PATHS.map((path) => ({ loc: site + path, lastmod: path === "/" || path === "/archive/" ? latest : null })),
     ...posts.map((p) => ({ loc: `${site}/posts/${p.id}/`, lastmod: p.data.date.toISOString().slice(0, 10) })),
+    { loc: `${site}/guides/`, lastmod: null },
+    ...guides.map((g) => ({ loc: `${site}/guides/${g.slug}/`, lastmod: g.updated })),
     ...tags.map((t) => ({ loc: `${site}/tag/${encodeURIComponent(t)}/`, lastmod: null })),
   ];
 
