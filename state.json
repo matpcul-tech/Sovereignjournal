@@ -2,14 +2,6 @@
   "nextTheme": 1,
   "written": [
     {
-      "date": "2026-10-03",
-      "slug": "2026-10-03-governance-before-compute",
-      "title": "The governance layer is not a formality",
-      "theme": "Governance Before Compute",
-      "reason": "trending",
-      "hook": "Anthropic joins ARPA-H clinical AI moonshot, will hold closed-door health care event - STAT"
-    },
-    {
       "date": "2026-10-04",
       "slug": "2026-10-04-building-from-a-phone",
       "title": "What a phone builds teaches what a framework misses",
@@ -480,6 +472,14 @@
       "theme": "Inclusive Adaptive Capacity",
       "reason": "rotation",
       "hook": "HLTH 2026: Viz.ai executive shares lessons from effort to expand AI adoption at rural hospitals - Fierce Healthcare"
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "2026-12-02-sovereignty-tension",
+      "title": "Speed is not the same thing as control",
+      "theme": "Sovereignty Tension",
+      "reason": "trending",
+      "hook": "AI adoption, data sovereignty and the future of energy operations - Energy Connects"
     }
   ]
 }
