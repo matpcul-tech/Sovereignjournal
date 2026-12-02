@@ -88,7 +88,7 @@ Crusoe Energy validated the waste-to-energy plus colocated GPU compute thesis. $
 
 **Chikasha CFM: **chikashcfm.vercel.app
 
-**AILT Leadership OS: **ailt-leadership.vercel.app
+**AILT Leadership OS: **www.ailt-leadership.com
 
 **Prompt Architect: **prompt-architect-gules.vercel.app
 
@@ -170,7 +170,7 @@ Sovereign Creations is the creator, authorship, and leadership venture spinning 
 
 - Sovereign Social: community-driven publishing platform.
 
-- AILT Leadership OS (ailt-leadership.vercel.app): framework, book, course, 6 tools, 12-week program. Book on Amazon KDP.
+- AILT Leadership OS (www.ailt-leadership.com): framework, book, course, 6 tools, 12-week program. Book on Amazon KDP.
 
 ## AILT governance note
 
