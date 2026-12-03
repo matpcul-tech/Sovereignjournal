@@ -2,14 +2,6 @@
   "nextTheme": 1,
   "written": [
     {
-      "date": "2026-10-04",
-      "slug": "2026-10-04-building-from-a-phone",
-      "title": "What a phone builds teaches what a framework misses",
-      "theme": "Building From a Phone",
-      "reason": "rotation",
-      "hook": "Michael Morris on tribal psychology and building AI agents for business students - Columbia Business School"
-    },
-    {
       "date": "2026-10-05",
       "slug": "2026-10-05-governance-before-compute",
       "title": "Anthropic got the moonshot. Who holds the governance layer?",
@@ -480,6 +472,14 @@
       "theme": "Sovereignty Tension",
       "reason": "trending",
       "hook": "AI adoption, data sovereignty and the future of energy operations - Energy Connects"
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "2026-12-03-one-node-at-a-time",
+      "title": "The DOE just doubled tribal energy funding. Now count the racks.",
+      "theme": "One Node at a Time",
+      "reason": "trending",
+      "hook": "DOE More Than Doubles Tribal Energy Funding, with Alaska in Focus - JD Supra"
     }
   ]
 }
