@@ -1,14 +1,6 @@
 {
-  "nextTheme": 1,
+  "nextTheme": 2,
   "written": [
-    {
-      "date": "2026-10-05",
-      "slug": "2026-10-05-governance-before-compute",
-      "title": "Anthropic got the moonshot. Who holds the governance layer?",
-      "theme": "Governance Before Compute",
-      "reason": "rotation",
-      "hook": "Anthropic joins ARPA-H clinical AI moonshot, will hold closed-door health care event - STAT"
-    },
     {
       "date": "2026-10-06",
       "slug": "2026-10-06-inclusive-adaptive-capacity",
@@ -480,6 +472,14 @@
       "theme": "One Node at a Time",
       "reason": "trending",
       "hook": "DOE More Than Doubles Tribal Energy Funding, with Alaska in Focus - JD Supra"
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "2026-12-04-sovereignty-tension",
+      "title": "Bob Blake built the grid first. Then he asked for the keys.",
+      "theme": "Sovereignty Tension",
+      "reason": "rotation",
+      "hook": "Red Lake Nation’s Bob Blake Honored for Advancing Indigenous Energy Sovereignty - The Circle News"
     }
   ]
 }
