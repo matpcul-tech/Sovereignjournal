@@ -1,14 +1,6 @@
 {
-  "nextTheme": 2,
+  "nextTheme": 3,
   "written": [
-    {
-      "date": "2026-10-06",
-      "slug": "2026-10-06-inclusive-adaptive-capacity",
-      "title": "Five hospitals got the AI. The question is who was in the room.",
-      "theme": "Inclusive Adaptive Capacity",
-      "reason": "rotation",
-      "hook": "Rural Health Matters: Pros and Cons of Using AI for Health Information - RFD-TV"
-    },
     {
       "date": "2026-10-07",
       "slug": "2026-10-07-sovereignty-tension",
@@ -480,6 +472,14 @@
       "theme": "Sovereignty Tension",
       "reason": "rotation",
       "hook": "Red Lake Nation’s Bob Blake Honored for Advancing Indigenous Energy Sovereignty - The Circle News"
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "2026-12-05-participatory-sensemaking",
+      "title": "The UN counted Indigenous data. Count who built the count.",
+      "theme": "Participatory Sensemaking",
+      "reason": "rotation",
+      "hook": ""
     }
   ]
 }
