@@ -1,14 +1,6 @@
 {
-  "nextTheme": 3,
+  "nextTheme": 4,
   "written": [
-    {
-      "date": "2026-10-07",
-      "slug": "2026-10-07-sovereignty-tension",
-      "title": "The speed you rent is the control you filed away",
-      "theme": "Sovereignty Tension",
-      "reason": "trending",
-      "hook": "UAE’s Open Innovation AI and NetApp Partner to Advance Sovereign AI Infrastructure - TechAfrica News"
-    },
     {
       "date": "2026-10-08",
       "slug": "2026-10-08-one-node-at-a-time",
@@ -480,6 +472,14 @@
       "theme": "Participatory Sensemaking",
       "reason": "rotation",
       "hook": ""
+    },
+    {
+      "date": "2026-12-06",
+      "slug": "2026-12-06-one-node-at-a-time",
+      "title": "The DOE doubled the money. Now count the racks.",
+      "theme": "One Node at a Time",
+      "reason": "rotation",
+      "hook": "DOE More Than Doubles Tribal Energy Funding, with Alaska in Focus - JD Supra"
     }
   ]
 }
