@@ -1,14 +1,6 @@
 {
-  "nextTheme": 4,
+  "nextTheme": 5,
   "written": [
-    {
-      "date": "2026-10-08",
-      "slug": "2026-10-08-one-node-at-a-time",
-      "title": "The Cheyenne and Arapaho said no to the data center",
-      "theme": "One Node at a Time",
-      "reason": "trending",
-      "hook": "Arizona Tribal Energy Summit highlights growing relationships between tribes and Arizona - Cronkite News"
-    },
     {
       "date": "2026-10-09",
       "slug": "2026-10-09-sovereignty-tension",
@@ -480,6 +472,14 @@
       "theme": "One Node at a Time",
       "reason": "rotation",
       "hook": "DOE More Than Doubles Tribal Energy Funding, with Alaska in Focus - JD Supra"
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "2026-12-07-cost-of-consistency",
+      "title": "The FDA drew a line. Know what holding it costs.",
+      "theme": "Cost of Consistency",
+      "reason": "rotation",
+      "hook": "Considerations for the Regulation of Generative AI-Medical Devices - U.S. Food and Drug Administration (.gov)"
     }
   ]
 }
