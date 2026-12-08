@@ -2,14 +2,6 @@
   "nextTheme": 5,
   "written": [
     {
-      "date": "2026-10-09",
-      "slug": "2026-10-09-sovereignty-tension",
-      "title": "The speed you buy is still someone else's map",
-      "theme": "Sovereignty Tension",
-      "reason": "rotation",
-      "hook": "Future-ready AI - Navigating sovereign AI infrastructure choices - NetApp"
-    },
-    {
       "date": "2026-10-10",
       "slug": "2026-10-10-participatory-sensemaking",
       "title": "Computers cannot make decisions",
@@ -480,6 +472,14 @@
       "theme": "Cost of Consistency",
       "reason": "rotation",
       "hook": "Considerations for the Regulation of Generative AI-Medical Devices - U.S. Food and Drug Administration (.gov)"
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "2026-12-08-inclusive-adaptive-capacity",
+      "title": "The officials promised AI. Count who wrote the list.",
+      "theme": "Inclusive Adaptive Capacity",
+      "reason": "trending",
+      "hook": "Trump officials say AI will help save rural health care. Some leaders in the field don’t believe it - STAT"
     }
   ]
 }
