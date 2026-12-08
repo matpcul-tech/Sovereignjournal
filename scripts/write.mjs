@@ -15,7 +15,16 @@ if (config.paused) {
   process.exit(0);
 }
 
-const today = new Date().toISOString().slice(0, 10);
+// Date and publish window follow Matthew's time zone (America/Chicago), not UTC.
+// GitHub often fires scheduled runs hours late; a late run after 6 PM Central
+// used to cross UTC midnight and publish tomorrow's entry (and email) that evening.
+const chicagoNow = new Date();
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit" }).format(chicagoNow);
+const chicagoHour = Number(new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23" }).format(chicagoNow));
+if (process.env.GITHUB_EVENT_NAME === "schedule" && (chicagoHour < 4 || chicagoHour >= 12) && !process.argv.includes("--force")) {
+  console.log(`Scheduled run at ${chicagoHour}:00 Central is outside the 4 AM to noon publish window. Skipping.`);
+  process.exit(0);
+}
 const existing = fs.readdirSync(postsDir).filter((f) => f.startsWith(today));
 if (existing.length && !process.argv.includes("--force")) {
   console.log(`A post for ${today} already exists (${existing[0]}). Use --force to write another.`);
