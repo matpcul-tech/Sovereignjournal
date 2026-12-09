@@ -1,14 +1,6 @@
 {
-  "nextTheme": 5,
+  "nextTheme": 6,
   "written": [
-    {
-      "date": "2026-10-10",
-      "slug": "2026-10-10-participatory-sensemaking",
-      "title": "Computers cannot make decisions",
-      "theme": "Participatory Sensemaking",
-      "reason": "rotation",
-      "hook": "Computers Cannot Make Decisions"
-    },
     {
       "date": "2026-10-11",
       "slug": "2026-10-11-one-node-at-a-time",
@@ -480,6 +472,14 @@
       "theme": "Inclusive Adaptive Capacity",
       "reason": "trending",
       "hook": "Trump officials say AI will help save rural health care. Some leaders in the field don’t believe it - STAT"
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "2026-12-09-psychological-safety-as-mediator",
+      "title": "Kodak put microfilm back in the drawer. Ask why the room let it.",
+      "theme": "Psychological Safety as Mediator",
+      "reason": "rotation",
+      "hook": ""
     }
   ]
 }
