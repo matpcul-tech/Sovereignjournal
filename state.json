@@ -1,14 +1,6 @@
 {
-  "nextTheme": 6,
+  "nextTheme": 7,
   "written": [
-    {
-      "date": "2026-10-11",
-      "slug": "2026-10-11-one-node-at-a-time",
-      "title": "The Department of Energy just handed tribes a blueprint",
-      "theme": "One Node at a Time",
-      "reason": "rotation",
-      "hook": "Harnessing Data Centers for Tribal Economic Development - Department of Energy (.gov)"
-    },
     {
       "date": "2026-10-12",
       "slug": "2026-10-12-cost-of-consistency",
@@ -480,6 +472,14 @@
       "theme": "Psychological Safety as Mediator",
       "reason": "rotation",
       "hook": ""
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "2026-12-10-the-data-moat",
+      "title": "PHI left the building. It went to an AI agent.",
+      "theme": "The Data Moat Is Local",
+      "reason": "rotation",
+      "hook": "Study Reveals Patient Data Is Being Exposed to Unauthorized AI Agents - The HIPAA Journal"
     }
   ]
 }
