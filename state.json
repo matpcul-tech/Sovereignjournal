@@ -2,14 +2,6 @@
   "nextTheme": 7,
   "written": [
     {
-      "date": "2026-10-12",
-      "slug": "2026-10-12-cost-of-consistency",
-      "title": "Federal broadband money has a rule for every dollar",
-      "theme": "Cost of Consistency",
-      "reason": "rotation",
-      "hook": ""
-    },
-    {
       "date": "2026-10-13",
       "slug": "2026-10-13-psychological-safety-as-mediator",
       "title": "Congress wants AI chatbot safety. Safety for whom?",
@@ -480,6 +472,14 @@
       "theme": "The Data Moat Is Local",
       "reason": "rotation",
       "hook": "Study Reveals Patient Data Is Being Exposed to Unauthorized AI Agents - The HIPAA Journal"
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "2026-12-11-governance-before-compute",
+      "title": "The governance layer is not the soft layer",
+      "theme": "Governance Before Compute",
+      "reason": "trending",
+      "hook": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices - Endpoints News"
     }
   ]
 }
