@@ -1,14 +1,6 @@
 {
-  "nextTheme": 7,
+  "nextTheme": 8,
   "written": [
-    {
-      "date": "2026-10-13",
-      "slug": "2026-10-13-psychological-safety-as-mediator",
-      "title": "Congress wants AI chatbot safety. Safety for whom?",
-      "theme": "Psychological Safety as Mediator",
-      "reason": "rotation",
-      "hook": "Congress takes up AI chatbot safety, addressing AMA concerns; corporate giants eye billions in rural health transformation funds; Queens pharmacy owner gets 5 years in $24.4M Medicare fraud – Morning Medical Update - Medical Economics"
-    },
     {
       "date": "2026-10-14",
       "slug": "2026-10-14-the-data-moat",
@@ -480,6 +472,14 @@
       "theme": "Governance Before Compute",
       "reason": "trending",
       "hook": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices - Endpoints News"
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "2026-12-12-equity-centered-flexibility",
+      "title": "Flexible for whom? Texas just showed the math.",
+      "theme": "Equity-Centered Flexibility",
+      "reason": "rotation",
+      "hook": "Texas power demand could triple over next six years on data center boom, grid operator says - Reuters"
     }
   ]
 }
