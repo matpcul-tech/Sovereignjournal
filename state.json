@@ -1,14 +1,6 @@
 {
-  "nextTheme": 8,
+  "nextTheme": 9,
   "written": [
-    {
-      "date": "2026-10-14",
-      "slug": "2026-10-14-the-data-moat",
-      "title": "PHI that stays put is a product, not a policy",
-      "theme": "The Data Moat Is Local",
-      "reason": "rotation",
-      "hook": ""
-    },
     {
       "date": "2026-10-15",
       "slug": "2026-10-15-equity-centered-flexibility",
@@ -480,6 +472,14 @@
       "theme": "Equity-Centered Flexibility",
       "reason": "rotation",
       "hook": "Texas power demand could triple over next six years on data center boom, grid operator says - Reuters"
+    },
+    {
+      "date": "2026-12-13",
+      "slug": "2026-12-13-building-from-a-phone",
+      "title": "H2O.ai hit 60 million downloads. I built from a phone.",
+      "theme": "Building From a Phone",
+      "reason": "rotation",
+      "hook": "H2O.ai Hits 60M Downloads: Open Source Meets Sovereign AI - The Futurum Group"
     }
   ]
 }
