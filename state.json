@@ -1,14 +1,6 @@
 {
-  "nextTheme": 9,
+  "nextTheme": 0,
   "written": [
-    {
-      "date": "2026-10-15",
-      "slug": "2026-10-15-equity-centered-flexibility",
-      "title": "Flexible data policy still picks a winner",
-      "theme": "Equity-Centered Flexibility",
-      "reason": "rotation",
-      "hook": "Fact check: What’s true and what’s not in Michigan’s data center debate - Bridge Michigan"
-    },
     {
       "date": "2026-10-16",
       "slug": "2026-10-16-sovereignty-tension",
@@ -480,6 +472,14 @@
       "theme": "Building From a Phone",
       "reason": "rotation",
       "hook": "H2O.ai Hits 60M Downloads: Open Source Meets Sovereign AI - The Futurum Group"
+    },
+    {
+      "date": "2026-12-14",
+      "slug": "2026-12-14-governance-before-compute",
+      "title": "The FDA can't regulate what it can't locate",
+      "theme": "Governance Before Compute",
+      "reason": "rotation",
+      "hook": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA - Bipartisan Policy Center"
     }
   ]
 }
