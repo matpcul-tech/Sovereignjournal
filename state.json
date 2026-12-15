@@ -1,14 +1,6 @@
 {
-  "nextTheme": 0,
+  "nextTheme": 1,
   "written": [
-    {
-      "date": "2026-10-16",
-      "slug": "2026-10-16-sovereignty-tension",
-      "title": "The keys you keep slow the clock you need",
-      "theme": "Sovereignty Tension",
-      "reason": "trending",
-      "hook": "Why Data Sovereignty Matters More for AI in Government - FedTech Magazine"
-    },
     {
       "date": "2026-10-17",
       "slug": "2026-10-17-building-from-a-phone",
@@ -480,6 +472,14 @@
       "theme": "Governance Before Compute",
       "reason": "rotation",
       "hook": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA - Bipartisan Policy Center"
+    },
+    {
+      "date": "2026-12-15",
+      "slug": "2026-12-15-inclusive-adaptive-capacity",
+      "title": "The ambient mic caught the room nobody thought to include",
+      "theme": "Inclusive Adaptive Capacity",
+      "reason": "rotation",
+      "hook": "Advancing Rural Health Through Ambient AI - American Hospital Association"
     }
   ]
 }
