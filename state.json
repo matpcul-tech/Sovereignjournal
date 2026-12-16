@@ -1,14 +1,6 @@
 {
-  "nextTheme": 1,
+  "nextTheme": 2,
   "written": [
-    {
-      "date": "2026-10-17",
-      "slug": "2026-10-17-building-from-a-phone",
-      "title": "One phone, one founder, one working AI stack",
-      "theme": "Building From a Phone",
-      "reason": "rotation",
-      "hook": "Sovereign AI: Building national capability while preserving choice - Arm Newsroom"
-    },
     {
       "date": "2026-10-18",
       "slug": "2026-10-18-governance-before-compute",
@@ -480,6 +472,14 @@
       "theme": "Inclusive Adaptive Capacity",
       "reason": "rotation",
       "hook": "Advancing Rural Health Through Ambient AI - American Hospital Association"
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "2026-12-16-sovereignty-tension",
+      "title": "Hitachi borrowed speed. Ask what it handed over.",
+      "theme": "Sovereignty Tension",
+      "reason": "rotation",
+      "hook": "Hitachi, Sakana AI partner on cyber defense and sovereign AI platforms for industrial and social infrastructure - Industrial Cyber"
     }
   ]
 }
