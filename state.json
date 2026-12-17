@@ -1,14 +1,6 @@
 {
-  "nextTheme": 2,
+  "nextTheme": 3,
   "written": [
-    {
-      "date": "2026-10-18",
-      "slug": "2026-10-18-governance-before-compute",
-      "title": "The governance layer has to pour before the concrete does",
-      "theme": "Governance Before Compute",
-      "reason": "rotation",
-      "hook": "Anthropic joins ARPA-H clinical AI moonshot, will hold closed-door health care event - STAT"
-    },
     {
       "date": "2026-10-19",
       "slug": "2026-10-19-inclusive-adaptive-capacity",
@@ -480,6 +472,14 @@
       "theme": "Sovereignty Tension",
       "reason": "rotation",
       "hook": "Hitachi, Sakana AI partner on cyber defense and sovereign AI platforms for industrial and social infrastructure - Industrial Cyber"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "2026-12-17-participatory-sensemaking",
+      "title": "The room you skip is the one that undoes the work",
+      "theme": "Participatory Sensemaking",
+      "reason": "rotation",
+      "hook": ""
     }
   ]
 }
