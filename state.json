@@ -1,14 +1,6 @@
 {
-  "nextTheme": 3,
+  "nextTheme": 4,
   "written": [
-    {
-      "date": "2026-10-19",
-      "slug": "2026-10-19-inclusive-adaptive-capacity",
-      "title": "The pharmacy fraud case teaches a leadership lesson",
-      "theme": "Inclusive Adaptive Capacity",
-      "reason": "rotation",
-      "hook": "Congress takes up AI chatbot safety, addressing AMA concerns; corporate giants eye billions in rural health transformation funds; Queens pharmacy owner gets 5 years in $24.4M Medicare fraud – Morning Medical Update - Medical Economics"
-    },
     {
       "date": "2026-10-20",
       "slug": "2026-10-20-sovereignty-tension",
@@ -480,6 +472,14 @@
       "theme": "Participatory Sensemaking",
       "reason": "rotation",
       "hook": ""
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "2026-12-18-one-node-at-a-time",
+      "title": "The MacArthur Foundation is thinking about tribal energy. So am I.",
+      "theme": "One Node at a Time",
+      "reason": "rotation",
+      "hook": "Developing Tribal Energy Independence - MacArthur Foundation"
     }
   ]
 }
