@@ -2,14 +2,6 @@
   "nextTheme": 4,
   "written": [
     {
-      "date": "2026-10-20",
-      "slug": "2026-10-20-sovereignty-tension",
-      "title": "The company that owns the rack owns the clock",
-      "theme": "Sovereignty Tension",
-      "reason": "rotation",
-      "hook": "Flexxon backs Tech4Biz to harden sovereign AI infrastructure - Dealroom"
-    },
-    {
       "date": "2026-10-21",
       "slug": "2026-10-21-participatory-sensemaking",
       "title": "The room already knew. You just didn't ask.",
@@ -480,6 +472,14 @@
       "theme": "One Node at a Time",
       "reason": "rotation",
       "hook": "Developing Tribal Energy Independence - MacArthur Foundation"
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "2026-12-19-governance-before-compute",
+      "title": "The keys go in before the rack goes up",
+      "theme": "Governance Before Compute",
+      "reason": "trending",
+      "hook": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA - Bipartisan Policy Center"
     }
   ]
 }
