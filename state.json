@@ -1,14 +1,6 @@
 {
-  "nextTheme": 4,
+  "nextTheme": 5,
   "written": [
-    {
-      "date": "2026-10-21",
-      "slug": "2026-10-21-participatory-sensemaking",
-      "title": "The room already knew. You just didn't ask.",
-      "theme": "Participatory Sensemaking",
-      "reason": "rotation",
-      "hook": "The 1.5°C goal of the Paris Agreement is no longer viable"
-    },
     {
       "date": "2026-10-22",
       "slug": "2026-10-22-one-node-at-a-time",
@@ -480,6 +472,14 @@
       "theme": "Governance Before Compute",
       "reason": "trending",
       "hook": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA - Bipartisan Policy Center"
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "2026-12-20-cost-of-consistency",
+      "title": "Every rule you hold has a price tag. Read it first.",
+      "theme": "Cost of Consistency",
+      "reason": "rotation",
+      "hook": "HIPAA Risk Analyses For Digital Health: Navigating AI, M&A And Vendor Diligence - Legal 500"
     }
   ]
 }
