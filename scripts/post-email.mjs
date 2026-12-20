@@ -53,7 +53,7 @@ function loadLatest() {
     return JSON.parse(fs.readFileSync(latestPath, "utf8"));
   }
 
-  const today = new Date().toISOString().slice(0, 10);
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   const files = fs.readdirSync(postsDir).filter((f) => f.endsWith(".md")).sort();
   const todays = files.filter((f) => f.startsWith(today));
   const dated = files.filter((f) => f !== ".gitkeep");

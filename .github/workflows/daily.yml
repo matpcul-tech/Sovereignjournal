@@ -51,7 +51,7 @@ jobs:
             echo "Nothing new to commit."
             echo "posted=false" >> "$GITHUB_ENV"
           else
-            git commit -m "journal: $(date -u +%F)"
+            git commit -m "journal: $(TZ=America/Chicago date +%F)"
             git push
             echo "posted=true" >> "$GITHUB_ENV"
           fi
