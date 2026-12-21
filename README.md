@@ -1,5 +1,7 @@
 # The Sovereign Journal
 
+**Live site:** [sovereignjournal.vercel.app](https://sovereignjournal.vercel.app) (also at [sovereig.app](https://www.sovereig.app))
+
 A daily writer for sovereign AI infrastructure and Adaptive Inclusive Leadership Theory. Every morning a GitHub Action reads live headlines, picks the theme that actually matches the news (or the next one in rotation), writes one entry in your voice, commits it, Vercel publishes the blog, LinkedIn gets a cut, and Buttondown emails the list.
 
 No database. No server. Cost is the Anthropic API call, roughly $0.10 to $0.30 a day on Sonnet.
