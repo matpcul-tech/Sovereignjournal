@@ -1,14 +1,6 @@
 {
-  "nextTheme": 5,
+  "nextTheme": 6,
   "written": [
-    {
-      "date": "2026-10-22",
-      "slug": "2026-10-22-one-node-at-a-time",
-      "title": "Developers are circling tribal land. Here is what they miss.",
-      "theme": "One Node at a Time",
-      "reason": "trending",
-      "hook": "Developers eye Native nations, tribal communities for new data center projects - News From The States"
-    },
     {
       "date": "2026-10-23",
       "slug": "2026-10-23-one-node-at-a-time",
@@ -480,6 +472,14 @@
       "theme": "Cost of Consistency",
       "reason": "rotation",
       "hook": "HIPAA Risk Analyses For Digital Health: Navigating AI, M&A And Vendor Diligence - Legal 500"
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "2026-12-21-psychological-safety-as-mediator",
+      "title": "Safety is not the room. It is the door that opens the room.",
+      "theme": "Psychological Safety as Mediator",
+      "reason": "rotation",
+      "hook": "ARPA-H Awards up to $5.4 Million To Ensure Safety of Clinical AI Agent for Heart Failure - Harvard Medical School"
     }
   ]
 }
