@@ -1,14 +1,6 @@
 {
-  "nextTheme": 6,
+  "nextTheme": 7,
   "written": [
-    {
-      "date": "2026-10-23",
-      "slug": "2026-10-23-one-node-at-a-time",
-      "title": "Readers told the industry: ask us first",
-      "theme": "One Node at a Time",
-      "reason": "rotation",
-      "hook": "Readers Oppose Data Centers Near Tribal Communities, Demand Tribal Say - Native News Online"
-    },
     {
       "date": "2026-10-24",
       "slug": "2026-10-24-cost-of-consistency",
@@ -480,6 +472,14 @@
       "theme": "Psychological Safety as Mediator",
       "reason": "rotation",
       "hook": "ARPA-H Awards up to $5.4 Million To Ensure Safety of Clinical AI Agent for Heart Failure - Harvard Medical School"
+    },
+    {
+      "date": "2026-12-22",
+      "slug": "2026-12-22-the-data-moat",
+      "title": "The data that never left the building made the sale",
+      "theme": "The Data Moat Is Local",
+      "reason": "rotation",
+      "hook": "While investors see business opportunities in sovereign AI, governments seek to protect infrastructure and public services - Revista Merca2.0"
     }
   ]
 }
