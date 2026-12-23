@@ -1,14 +1,6 @@
 {
-  "nextTheme": 7,
+  "nextTheme": 8,
   "written": [
-    {
-      "date": "2026-10-24",
-      "slug": "2026-10-24-cost-of-consistency",
-      "title": "California just showed you the bill for rigid rules",
-      "theme": "Cost of Consistency",
-      "reason": "rotation",
-      "hook": "California cities pull the plug on data centers after state regulations don’t scale up fast enough - CalMatters"
-    },
     {
       "date": "2026-10-25",
       "slug": "2026-10-25-psychological-safety-as-mediator",
@@ -480,6 +472,14 @@
       "theme": "The Data Moat Is Local",
       "reason": "rotation",
       "hook": "While investors see business opportunities in sovereign AI, governments seek to protect infrastructure and public services - Revista Merca2.0"
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "2026-12-23-equity-centered-flexibility",
+      "title": "Flexible policy bends toward whoever already holds the pen",
+      "theme": "Equity-Centered Flexibility",
+      "reason": "rotation",
+      "hook": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA - Bipartisan Policy Center"
     }
   ]
 }
