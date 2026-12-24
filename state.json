@@ -2,14 +2,6 @@
   "nextTheme": 8,
   "written": [
     {
-      "date": "2026-10-25",
-      "slug": "2026-10-25-psychological-safety-as-mediator",
-      "title": "The channel has to be open before the signal travels",
-      "theme": "Psychological Safety as Mediator",
-      "reason": "rotation",
-      "hook": "Sokaogon partners on workforce training for $72M broadband network - Tribal Business News"
-    },
-    {
       "date": "2026-10-26",
       "slug": "2026-10-26-sovereignty-tension",
       "title": "Borrowed rails run fast. They just don't run yours.",
@@ -479,6 +471,14 @@
       "title": "Flexible policy bends toward whoever already holds the pen",
       "theme": "Equity-Centered Flexibility",
       "reason": "rotation",
+      "hook": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA - Bipartisan Policy Center"
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "2026-12-24-governance-before-compute",
+      "title": "The governance layer holds the keys, not the rack",
+      "theme": "Governance Before Compute",
+      "reason": "trending",
       "hook": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA - Bipartisan Policy Center"
     }
   ]
