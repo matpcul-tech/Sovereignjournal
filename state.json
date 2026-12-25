@@ -1,14 +1,6 @@
 {
-  "nextTheme": 8,
+  "nextTheme": 9,
   "written": [
-    {
-      "date": "2026-10-26",
-      "slug": "2026-10-26-sovereignty-tension",
-      "title": "Borrowed rails run fast. They just don't run yours.",
-      "theme": "Sovereignty Tension",
-      "reason": "trending",
-      "hook": "Sovereign AI Will Decide The Future Of Sovereign Cloud Services - Forrester"
-    },
     {
       "date": "2026-10-27",
       "slug": "2026-10-27-the-data-moat",
@@ -480,6 +472,14 @@
       "theme": "Governance Before Compute",
       "reason": "trending",
       "hook": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA - Bipartisan Policy Center"
+    },
+    {
+      "date": "2026-12-25",
+      "slug": "2026-12-25-building-from-a-phone",
+      "title": "The phone in my hand built the governance layer",
+      "theme": "Building From a Phone",
+      "reason": "rotation",
+      "hook": "Fights over building power lines to data centers could test the question of who benefits from AI - AP News"
     }
   ]
 }
